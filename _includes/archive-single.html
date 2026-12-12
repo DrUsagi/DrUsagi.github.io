@@ -63,7 +63,7 @@
             {% if post.category == 'conferences' %}
               Presented at <i>{{ post.venue }}</i>, {{ post.date | default: "1900-01-01" | date: "%Y" }}
             {% elsif post.category == 'preprints' %}
-              {{ post.status | default: "Working paper" }}
+              {% if post.status == 'Under Review' %}<span aria-hidden="true">&ndash; </span>{% endif %}{{ post.status | default: "Working paper" }}
             {% else %}
               Published in <strong><em>{{ post.venue | escape }}</em></strong>
               {% for ranking in post.journal_rankings %}

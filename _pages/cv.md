@@ -37,9 +37,11 @@ Journal Articles
 
 Working Papers
 ======
-* **Shaohui Wang** {{ single_author }}. Governing the Peer-Review Commons in the Age of AI. *Under Review*.
+* **Shaohui Wang** {{ single_author }}. Governing the Peer-Review Commons in the Age of AI.
+  * Under Review
 * **Shaohui Wang** {{ single_author }}. The Delegation Efficient Frontier: Evaluating Human-AI Task Allocation. [SSRN 7275801](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7275801). Scheduled for presentation at [WISE 2026](https://wiseconf2026.github.io/).
 * **Shaohui Wang and Siwei Wang**. Dividing Residual Control over AI Learning Assets: Complementary Investment Across Firm Boundaries. [SSRN 7253399](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7253399)
+  * Under Review
 * **Shaohui Wang** {{ single_author }}. Who Controls the Model? AI Control Rights and Underinvestment.
   * Presented at AOM Annual Meeting 2026, Philadelphia, USA (TIM Division)
 * **Shaohui Wang** {{ single_author }}. Positive-unlabeled learning without instruments: identified sets for latent-class moments under selected-at-random labeling. [SSRN 6664249](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6664249)
