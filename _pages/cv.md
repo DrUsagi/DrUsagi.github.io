@@ -62,7 +62,7 @@ Teaching
 
 Services
 ======
-* **Information Systems Research** Ad hoc reviewer
+* **Information Systems Research** Ad-hoc reviewer
 * **Requirements Engineering** Ad-hoc reviewer
 * **ICIS** Ad-hoc reviewer (3 papers) for *International Conference on Information Systems (ICIS) 2026*
 * **WITS** Ad-hoc reviewer (2 papers) for *Workshop on Information Technologies and Systems (WITS) 2026*
