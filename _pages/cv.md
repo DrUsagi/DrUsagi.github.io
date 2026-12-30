@@ -43,7 +43,7 @@ Working Papers
 * **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. The Delegation Efficient Frontier: Evaluating Human-AI Task Allocation. [Earlier version on SSRN (7275801)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7275801).
   * Presented at [WISE 2026](https://wiseconf2026.github.io/), Lisbon, Portugal
 * **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. Organizing AI Review under Scarce Human Verification.
-  * Presented at the ISS–ISR Workshop 2026
+  * Presented at the ISS-ISR Paper Development Workshop 2026
 * **Shaohui Wang** {{ single_author }}. Positive-unlabeled learning without instruments: identified sets for latent-class moments under selected-at-random labeling. [SSRN 6664249](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6664249)
 * **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. An Accountable Control Layer for Compassionate LLM: A Design Science Approach.
   * Rejected at Information Systems Research, Preparing for Journal Submission
@@ -55,7 +55,7 @@ Conference Papers
 Conference Presentations
 ======
 * **Shaohui Wang** {{ single_author }}. The Delegation Efficient Frontier: Evaluating Human-AI Task Allocation. Presented at the [Workshop on Information Systems and Economics (WISE)](https://wiseconf2026.github.io/), 2026, Lisbon, Portugal.
-* **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. Organizing AI Review under Scarce Human Verification. Presented at the ISS–ISR Workshop, 2026, San Francisco, CA, USA.
+* **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. Organizing AI Review under Scarce Human Verification. Presented at the ISS-ISR Paper Development Workshop, 2026, San Francisco, CA, USA.
 * **Shaohui Wang** {{ single_author }}. Unbundling Control in AI Sourcing: Contractual Rights and Complementary Investment. Presented at the *Academy of Management Annual Meeting*, 2026, Philadelphia, USA (TIM Division).
 * **Shaohui Wang** {{ single_author }}. Optimizing Business Forecasting through Human-AI Decision Fusion: A Theoretical Framework and Simulation Study. Presented at the *International Conference on Information Systems (ICIS)*, 2025, Nashville, USA.
 
