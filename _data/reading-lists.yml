@@ -1971,6 +1971,20 @@ topics:
         url: "https://doi.org/10.2307/1912531"
         notes: "When two players take turns making offers, the cost of waiting helps determine how much each can claim."
 
+      - title: "Bargaining Foundations of Shapley Value"
+        authors: "Gul, F."
+        year: 1989
+        venue: "Econometrica"
+        url: "https://doi.org/10.2307/1912573"
+        notes: "How can a sequence of bilateral bargains over complementary resources give rise to the Shapley value?"
+
+      - title: "Repeated Games with Long-Run and Short-Run Players"
+        authors: "Fudenberg, D., Kreps, D. M., & Maskin, E. S."
+        year: 1990
+        venue: "The Review of Economic Studies"
+        url: "https://doi.org/10.2307/2298086"
+        notes: "What outcomes can patient players sustain in a repeated game when some of their counterparts participate only once?"
+
       - title: "The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration"
         authors: "Grossman, S. J., & Hart, O. D."
         year: 1986
@@ -1978,12 +1992,54 @@ topics:
         url: "https://doi.org/10.1086/261404"
         notes: "Giving one firm control over decisions a contract leaves open can strengthen its incentive to invest while weakening its partner's."
 
+      - title: "Organizing the Global Value Chain"
+        authors: "Antràs, P., & Chor, D."
+        year: 2013
+        venue: "Econometrica"
+        url: "https://doi.org/10.3982/ECTA10813"
+        notes: "A supplier’s position in a production chain can change whether the final producer wants to own that stage of production."
+
       - title: "Licensing Contracts: Control Rights, Options, and Timing"
         authors: "Crama, P., De Reyck, B., & Taneri, N."
         year: 2017
         venue: "Management Science"
         url: "https://doi.org/10.1287/mnsc.2015.2386"
         notes: "Why might an inventor earn more by letting a marketing partner decide whether to launch the product?"
+
+      - title: "Milestone Payments or Royalties? Contract Design for R&D Licensing"
+        authors: "Crama, P., De Reyck, B., & Degraeve, Z."
+        year: 2008
+        venue: "Operations Research"
+        url: "https://doi.org/10.1287/opre.1080.0589"
+        notes: "How should a licensor combine upfront fees, milestone payments, and royalties when the licensee’s valuation and development effort are private?"
+
+      - title: "Job Market Signaling"
+        authors: "Spence, M."
+        year: 1973
+        venue: "The Quarterly Journal of Economics"
+        url: "https://doi.org/10.2307/1882010"
+        notes: "Education can signal productivity to employers when more productive workers find it less costly to acquire."
+
+      - title: "A Simple Model of Herd Behavior"
+        authors: "Banerjee, A. V."
+        year: 1992
+        venue: "The Quarterly Journal of Economics"
+        url: "https://doi.org/10.2307/2118364"
+        notes: "People who observe earlier decisions can rationally ignore their own information and follow the crowd."
+
+      - title: "Social Value of Public Information"
+        authors: "Morris, S., & Shin, H. S."
+        year: 2002
+        venue: "American Economic Review"
+        url: "https://doi.org/10.1257/000282802762024610"
+        notes: "When people want to coordinate their actions, they may put too much weight on a public forecast and too little on private signals."
+
+      - title: "Berk-Nash Equilibrium: A Framework for Modeling Agents With Misspecified Models"
+        authors: "Esponda, I., & Pouzo, D."
+        year: 2016
+        venue: "Econometrica"
+        url: "https://doi.org/10.3982/ECTA12609"
+        notes: "How do players choose their best responses when none of their models can fully explain the outcomes they observe?"
 
       - title: "Strategic Information Transmission"
         authors: "Crawford, V. P., & Sobel, J."
@@ -1999,12 +2055,33 @@ topics:
         url: "https://doi.org/10.1257/aer.101.6.2590"
         notes: "How should a sender design a signal before seeing the evidence if the receiver knows how the signal works?"
 
+      - title: "On Information Design in Games"
+        authors: "Mathevet, L., Perego, J., & Taneva, I."
+        year: 2020
+        venue: "Journal of Political Economy"
+        url: "https://doi.org/10.1086/705332"
+        notes: "Disclosing information changes both what players know and what they believe other players know."
+
+      - title: "The Design and Price of Information"
+        authors: "Bergemann, D., Bonatti, A., & Smolin, A."
+        year: 2018
+        venue: "American Economic Review"
+        url: "https://doi.org/10.1257/aer.20161079"
+        notes: "What buyers already know shapes which information products a seller offers and how much each costs."
+
       - title: "Bargaining over Data: When Does Making the Buyer More Informed Help?"
         authors: "Ray, J., Menon, S., & Mookerjee, V."
         year: 2020
         venue: "Information Systems Research"
         url: "https://doi.org/10.1287/isre.2019.0872"
         notes: "A data seller can sometimes rescue a negotiation by showing a demo that corrects the buyer's low estimate of the data's value."
+
+      - title: "Collusion by Algorithm: Does Better Demand Prediction Facilitate Coordination Between Sellers?"
+        authors: "Miklós-Thal, J., & Tucker, C."
+        year: 2019
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.2019.3287"
+        notes: "Better demand forecasts can undermine collusion by revealing when a seller stands to gain the most from undercutting rivals."
 
       - title: "Formal and Real Authority in Organizations"
         authors: "Aghion, P., & Tirole, J."
@@ -2026,6 +2103,13 @@ topics:
         venue: "The Review of Economic Studies"
         url: "https://doi.org/10.1111/j.1467-937X.2007.00471.x"
         notes: "Which choices should a principal leave open to an agent who knows more but wants a different outcome?"
+
+      - title: "Delegation in Veto Bargaining"
+        authors: "Kartik, N., Kleiner, A., & Van Weelden, R."
+        year: 2021
+        venue: "American Economic Review"
+        url: "https://doi.org/10.1257/aer.20201817"
+        notes: "How much choice should a proposer give someone who can veto the outcome and keep the status quo?"
 
       - title: "Price Delegation with Learning Agents"
         authors: "Atasu, A., Ciocan, D. F., & Désir, A."
@@ -2051,6 +2135,20 @@ topics:
         venue: "Academy of Management Review"
         url: "https://doi.org/10.5465/amr.2007.24351453"
         notes: "A guide to turning a few theoretical assumptions into a simulation and using unexpected results to refine the theory."
+
+      - title: "Exploratory Modeling for Policy Analysis"
+        authors: "Bankes, S."
+        year: 1993
+        venue: "Operations Research"
+        url: "https://doi.org/10.1287/opre.41.3.435"
+        notes: "Exploratory models let policymakers compare decisions across plausible assumptions without committing to a single forecast."
+
+      - title: "Simulation Modeling in Organizational and Management Research"
+        authors: "Harrison, J. R., Lin, Z., Carroll, G. R., & Carley, K. M."
+        year: 2007
+        venue: "Academy of Management Review"
+        url: "https://doi.org/10.5465/amr.2007.26586485"
+        notes: "The authors show how to turn an organizational theory into a simulation and assess what its results tell us."
 
       - title: "Active Nonlinear Tests (ANTs) of Complex Simulation Models"
         authors: "Miller, J. H."
@@ -2087,12 +2185,75 @@ topics:
         url: "https://doi.org/10.1287/mnsc.43.7.934"
         notes: "When organizational choices interact, firms that make small improvements from different starting points can end up on different local peaks."
 
+      - title: "Balancing Search and Stability: Interdependencies Among Elements of Organizational Design"
+        authors: "Rivkin, J. W., & Siggelkow, N."
+        year: 2003
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.49.3.290.12740"
+        notes: "How do incentives, departmental boundaries, and managerial oversight jointly affect the search for better ways of working?"
+
       - title: "The Network Structure of Exploration and Exploitation"
         authors: "Lazer, D., & Friedman, A."
         year: 2007
         venue: "Administrative Science Quarterly"
         url: "https://doi.org/10.2189/asqu.52.4.667"
         notes: "In simulated networks, sharing good solutions quickly helps groups at first but can crowd out the search for better alternatives."
+
+      - title: "Balancing Exploration and Exploitation Through Structural Design: The Isolation of Subgroups and Organizational Learning"
+        authors: "Fang, C., Lee, J., & Schilling, M. A."
+        year: 2010
+        venue: "Organization Science"
+        url: "https://doi.org/10.1287/orsc.1090.0468"
+        notes: "Partially isolated teams can explore different solutions before the most promising ones spread across the organization."
+
+      - title: "Searching for Structure: Formal Organization Design as a Guide to Network Evolution"
+        authors: "Clement, J., & Puranam, P."
+        year: 2018
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.2017.2807"
+        notes: "Even a loosely enforced reporting structure can shape the informal networks that emerge as people choose whom to work with."
+
+      - title: "The Dual Challenge of Search and Coordination for Organizational Adaptation: How Structures of Influence Matter"
+        authors: "Koçak, Ö., Levinthal, D. A., & Puranam, P."
+        year: 2023
+        venue: "Organization Science"
+        url: "https://doi.org/10.1287/orsc.2022.1601"
+        notes: "Simulated teams face two challenges at once: finding better actions and coordinating their choices as they learn from one another."
+
+      - title: "When Bad News Is Sugarcoated: Information Distortion, Organizational Search and the Behavioral Theory of the Firm"
+        authors: "Fang, C., Kim, J.-H., & Milliken, F. J."
+        year: 2014
+        venue: "Strategic Management Journal"
+        url: "https://doi.org/10.1002/smj.2146"
+        notes: "How does softening bad news on its way up the hierarchy change when a firm searches for better routines?"
+
+      - title: "Social Network Effects on the Extent of Innovation Diffusion: A Computer Simulation"
+        authors: "Abrahamson, E., & Rosenkopf, L."
+        year: 1997
+        venue: "Organization Science"
+        url: "https://doi.org/10.1287/orsc.8.3.289"
+        notes: "The authors vary the ties between firms to see how far an innovation spreads when firms follow earlier adopters."
+
+      - title: "Emerging Innovation Niches: An Agent Based Model"
+        authors: "Lopolito, A., Morone, P., & Taylor, R."
+        year: 2013
+        venue: "Research Policy"
+        url: "https://doi.org/10.1016/j.respol.2013.03.002"
+        notes: "An agent-based model traces how shared expectations, learning, and new ties help a niche technology take hold."
+
+      - title: "Meeting, Mating, and Intermediating: How Incubators Can Overcome Weak Network Problems in Entrepreneurial Ecosystems"
+        authors: "van Rijnsoever, F. J."
+        year: 2020
+        venue: "Research Policy"
+        url: "https://doi.org/10.1016/j.respol.2019.103884"
+        notes: "The model compares how incubators help startups meet potential investors and turn those meetings into funding relationships."
+
+      - title: "Technological Paradigms, Labour Creation and Destruction in a Multi-Sector Agent-Based Model"
+        authors: "Dosi, G., Pereira, M. C., Roventini, A., & Virgillito, M. E."
+        year: 2022
+        venue: "Research Policy"
+        url: "https://doi.org/10.1016/j.respol.2022.104565"
+        notes: "When can jobs created in new industries offset the jobs that technological change displaces in existing ones?"
 
       - title: "Consumption and Performance: Understanding Longitudinal Dynamics of Recommender Systems via an Agent-Based Simulation Framework"
         authors: "Zhang, J., Adomavicius, G., Gupta, A., & Ketter, W."
@@ -2114,6 +2275,13 @@ topics:
         venue: "MIS Quarterly"
         url: "https://doi.org/10.25300/MISQ/2023/17710"
         notes: "How does the complexity of a market opportunity affect whether partners use an innovation platform and who profits from it?"
+
+      - title: "Emergent Phenomena in Scientific Publishing: A Simulation Exercise"
+        authors: "Kapeller, J., & Steinerberger, S."
+        year: 2016
+        venue: "Research Policy"
+        url: "https://doi.org/10.1016/j.respol.2016.08.004"
+        notes: "A simulation of journal submissions and referee decisions asks how reliably the publication process selects stronger papers."
 
       - title: "The Big Consequences of Small Biases: A Simulation of Peer Review"
         authors: "Day, T. E."

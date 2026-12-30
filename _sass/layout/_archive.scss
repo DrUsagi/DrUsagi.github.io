@@ -119,7 +119,7 @@
 }
 
 
-/* Publications, talks and teaching archives */
+/* Shared archive cards */
 .entry-cards {
   --entry-border: #cddbe0;
   --entry-accent: #387f94;
@@ -167,6 +167,9 @@
 
   .wordwrap a,
   .archive__item-title a,
+  .archive__item-excerpt a,
+  .reading-list-topics a,
+  .reading-list-back,
   .publication__venue a {
     color: var(--entry-link);
     text-underline-offset: 0.18em;
@@ -269,6 +272,58 @@
     .archive__item-links .btn { min-height: 40px; }
     .archive__item .entry__meta { row-gap: 0.25rem; }
   }
+
+  .reading-list-topics,
+  .reading-list-container {
+    scroll-margin-top: 5rem;
+  }
+
+  .reading-list-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.55rem 1.2rem;
+    font-size: 0.92rem;
+  }
+
+  .reading-list-header {
+    margin-top: 1.6rem;
+    list-style: none;
+    cursor: pointer;
+
+    &::-webkit-details-marker { display: none; }
+
+    h2 {
+      display: flex;
+      align-items: center;
+      gap: 0.45em;
+      margin: 0;
+      font-size: 1.22rem;
+    }
+
+    small {
+      font-size: 0.8em;
+      font-weight: normal;
+      color: var(--entry-secondary);
+    }
+
+    i {
+      margin-inline-start: auto;
+      font-size: 0.75em;
+      color: var(--entry-link);
+    }
+  }
+
+  .reading-list-container:not([open]) .reading-list-header i {
+    transform: rotate(-90deg);
+  }
+
+  .reading-list-description {
+    margin: 0.45rem 0 1rem;
+    color: var(--entry-secondary);
+    font-size: 0.91rem;
+  }
+
+  .reading-list-back { font-size: 0.85rem; }
 }
 
 /*

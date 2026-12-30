@@ -1,185 +1,60 @@
 ---
 layout: archive
+entry_cards: true
 title: "Reading List"
 permalink: /reading-list/
 author_profile: true
 ---
 
-{% include base_path %}
-
-<style>
-  .reading-list-topics {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5em 1.25em;
-    margin: 1em 0 1.5em;
-    font-size: 0.9em;
-    font-weight: 600;
-  }
-
-  .reading-list-topics a {
-    color: inherit;
-    text-decoration: underline;
-    text-decoration-color: var(--global-link-color);
-    text-underline-offset: 0.25em;
-  }
-
-  .reading-list-topics a:hover,
-  .reading-list-topics a:focus-visible {
-    text-decoration-color: currentColor;
-  }
-
-  .reading-list-container {
-    margin-bottom: 2em;
-  }
-  
-  .reading-list-header {
-    scroll-margin-top: 80px;
-    cursor: pointer;
-    user-select: none;
-    padding: 1em;
-    background-color: #f8f9fa;
-    border: 2px solid #8B5CF6;
-    border-radius: 8px;
-    margin-bottom: 1em;
-    transition: background-color 0.3s ease;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-  }
-  
-  .reading-list-header:hover {
-    background-color: #f0f0f0;
-  }
-  
-  .reading-list-header h2 {
-    margin: 0;
-    color: #8B5CF6;
-    font-size: 1.5em;
-  }
-  
-  .reading-list-toggle {
-    font-size: 1.2em;
-    color: #8B5CF6;
-    transition: transform 0.3s ease;
-    margin-left: 1em;
-  }
-  
-  .reading-list-content {
-    overflow: hidden;
-    transition: max-height 0.5s ease, opacity 0.3s ease;
-    max-height: 99999px;
-    opacity: 1;
-  }
-  
-  .reading-list-content.collapsed {
-    max-height: 0;
-    opacity: 0;
-    margin: 0;
-    padding: 0;
-  }
-  
-  .reading-list-description {
-    color: #666;
-    margin-bottom: 1.5em;
-    font-style: italic;
-  }
-  
-  .reading-list-items {
-    list-style: none;
-    padding-left: 0;
-    margin-top: 1em;
-  }
-  
-  .reading-list-item {
-    margin-bottom: 1.5em;
-    padding-left: 1em;
-    border-left: 3px solid #8B5CF6;
-  }
-  
-  .reading-list-item strong {
-    font-size: 1.05em;
-  }
-  
-  .reading-list-number {
-    color: #8B5CF6;
-    margin-right: 0.5em;
-  }
-</style>
-
-This page contains curated reading lists organized by topic. These are papers, books, and articles that I find particularly valuable for my research and interests.
-
-<nav class="reading-list-topics" aria-label="Reading list topics">
+<nav class="reading-list-topics list__item" id="topics" aria-label="Reading list topics">
   {% for topic in site.data.reading-lists.topics %}
-    <a href="#{{ topic.name | slugify }}">{{ topic.name }}</a>
+    <a href="#{{ topic.name | slugify }}">{{ topic.name | escape }}</a>
   {% endfor %}
 </nav>
 
 {% for topic in site.data.reading-lists.topics %}
-  <div class="reading-list-container">
-    <div class="reading-list-header" id="{{ topic.name | slugify }}" onclick="toggleReadingList('{{ topic.name | slugify }}')">
-      <h2>{{ topic.name }}</h2>
-      <span class="reading-list-toggle" id="toggle-{{ topic.name | slugify }}">▼</span>
-    </div>
-    
-    <div class="reading-list-content" id="content-{{ topic.name | slugify }}">
-      <p class="reading-list-description"><em>{{ topic.description }}</em></p>
-      
-      <ul class="reading-list-items">
-        {% assign sorted_items = topic.items %}
-        {% unless topic.order == 'curated' %}
-          {% assign sorted_items = topic.items | sort: 'title' %}
-        {% endunless %}
-        {% for item in sorted_items %}
-          <li class="reading-list-item">
-            <strong><span class="reading-list-number">[{{ forloop.index }}]</span>{{ item.title }}</strong>
-            {% if item.authors %}
-              <br><span style="color: #555;">{{ item.authors }}</span>
-            {% endif %}
-            {% if item.venue %}
-              <br><span style="color: #777; font-size: 0.95em;"><em>{{ item.venue }}</em></span>
-            {% endif %}
-            {% if item.year %}
-              <span style="color: #555;">({{ item.year }})</span>
-            {% endif %}
-            {% if item.url %}
-              <br><a href="{{ item.url }}" target="_blank" rel="noopener noreferrer" style="color: #8B5CF6; text-decoration: none;">🔗 View</a>
-            {% endif %}
-            {% if item.notes %}
-              <br><span style="color: #666; font-style: italic; font-size: 0.95em;">{{ item.notes }}</span>
-            {% endif %}
-          </li>
-        {% endfor %}
-      </ul>
-      
-      <hr style="margin: 3em 0; border: none; border-top: 2px solid #eee;">
-    </div>
-  </div>
+  <details class="reading-list-container list__item" id="{{ topic.name | slugify }}" open>
+    <summary class="reading-list-header">
+      <h2>
+        {{ topic.name | escape }} <small>({{ topic.items.size }})</small>
+        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+      </h2>
+    </summary>
+    <p class="reading-list-description">{{ topic.description | escape }}</p>
+    {% assign sorted_items = topic.items %}
+    {% unless topic.order == 'curated' %}
+      {% assign sorted_items = topic.items | sort: 'title' %}
+    {% endunless %}
+    {% for item in sorted_items %}
+      <article class="archive__item reading-list-item">
+        <h3 class="archive__item-title">
+          {{ forloop.index }}.
+          {% if item.url and item.url != empty %}
+            <a href="{{ item.url | escape }}" target="_blank" rel="noopener noreferrer">{{ item.title | escape }}</a>
+          {% else %}
+            {{ item.title | escape }}
+          {% endif %}
+        </h3>
+        {% if item.authors %}<p class="entry__byline">{{ item.authors | escape }}</p>{% endif %}
+        {% if item.venue or item.year %}
+          <p class="entry__venue">{% if item.venue %}<em>{{ item.venue | escape }}</em>{% endif %} {% if item.year %}({{ item.year }}){% endif %}</p>
+        {% endif %}
+        {% if item.notes and item.notes != empty %}<p class="entry__summary">{{ item.notes | escape }}</p>{% endif %}
+      </article>
+    {% endfor %}
+    <a class="reading-list-back" href="#topics"><i class="fas fa-arrow-up" aria-hidden="true"></i> All topics</a>
+  </details>
 {% endfor %}
 
 <script>
-  function toggleReadingList(topicId) {
-    const content = document.getElementById('content-' + topicId);
-    const toggle = document.getElementById('toggle-' + topicId);
-    
-    if (content.classList.contains('collapsed')) {
-      content.classList.remove('collapsed');
-      toggle.textContent = '▼';
-      toggle.style.transform = 'rotate(0deg)';
-    } else {
-      content.classList.add('collapsed');
-      toggle.textContent = '▶';
-      toggle.style.transform = 'rotate(0deg)';
-    }
+  function openReadingTopic(hash) {
+    const topic = document.getElementById(hash.slice(1));
+    if (topic && topic.matches('details.reading-list-container')) topic.open = true;
   }
-  
+
   document.querySelectorAll('.reading-list-topics a').forEach(function(link) {
-    link.addEventListener('click', function() {
-      const topicId = link.hash.slice(1);
-      if (document.getElementById('content-' + topicId).classList.contains('collapsed')) {
-        toggleReadingList(topicId);
-      }
-    });
+    link.addEventListener('click', function() { openReadingTopic(link.hash); });
   });
+  window.addEventListener('hashchange', function() { openReadingTopic(location.hash); });
 </script>
 
