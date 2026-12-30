@@ -106,6 +106,9 @@
         <span><i class="far fa-calendar" aria-hidden="true"></i> {% if post.term %}{{ post.term }}{% else %}{{ post.date | date: "%Y" }}{% endif %}</span>
         {% if post.evaluation %}<span><i class="fas fa-clipboard-check" aria-hidden="true"></i> Teaching Evaluation: <strong>{{ post.evaluation }}</strong></span>{% endif %}
       </p>
+      {% if post.student_feedback.size > 0 %}
+        {% include student-feedback.html comments=post.student_feedback %}
+      {% endif %}
     {% endif %}
     
     {% if post.citation %}

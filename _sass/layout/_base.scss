@@ -112,6 +112,19 @@ blockquote {
   }
 }
 
+.student-feedback {
+  margin: 0.9rem 0;
+  font-size: 0.91rem;
+  line-height: 1.55;
+
+  blockquote {
+    margin: 0.55rem 0 0;
+    padding: 0 0 0 0.85em;
+    border-left: 2px solid var(--global-link-color);
+    font-style: normal;
+  }
+}
+
 /* links */
 
 a {

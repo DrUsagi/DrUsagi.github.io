@@ -9,6 +9,7 @@ redirect_from:
 
 {% include base_path %}
 {% assign cis_8694 = site.teaching | where: 'url', '/teaching/cis-8694-fall-2026/' | first %}
+{% assign agentic_lecture = site.teaching | where: 'url', '/teaching/2025-spring-agentic-ai' | first %}
 {% capture single_author %}<span class="publication__badge"><i class="fas fa-user" aria-hidden="true"></i> Single Author</span>{% endcapture %}
 
 <div style="text-align: center; margin-bottom: 2em;">
@@ -60,8 +61,18 @@ Conference Presentations
 
 Teaching
 ======
-* **[{{ cis_8694.title }}]({{ cis_8694.url | relative_url }})**, {{ cis_8694.term }}. Independent Instructor, master's course, Georgia State University.<br>
-  Teaching Evaluation: **{{ cis_8694.evaluation }}** · [Download lecture slides]({{ cis_8694.url | relative_url }}#lecture-slides)
+<ul>
+  <li>
+    <strong><a href="{{ cis_8694.url | relative_url }}">{{ cis_8694.title }}</a></strong>, {{ cis_8694.term }}. {{ cis_8694.type }}, Georgia State University.<br>
+    {{ cis_8694.excerpt | strip_html | strip }}<br>
+    Teaching Evaluation: <strong>{{ cis_8694.evaluation }}</strong> · <a href="{{ cis_8694.url | relative_url }}#lecture-slides">Download lecture slides</a>
+    {% include student-feedback.html comments=cis_8694.student_feedback %}
+  </li>
+  <li>
+    <strong><a href="{{ agentic_lecture.url | relative_url }}">{{ agentic_lecture.title }}</a></strong>, {{ agentic_lecture.term }}. {{ agentic_lecture.type }}, {{ agentic_lecture.venue }}.
+    <a href="{{ agentic_lecture.slidesurl | relative_url }}" download>Download lecture slides</a>
+  </li>
+</ul>
 
 Services
 ======

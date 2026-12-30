@@ -1,0 +1,6 @@
+<div class="student-feedback">
+  <strong>Selected Student Feedback</strong>
+  {%- for comment in include.comments %}
+    <blockquote>&ldquo;{{ comment | escape }}&rdquo;</blockquote>
+  {%- endfor %}
+</div>
