@@ -3,7 +3,7 @@ title: "Governing the Peer-Review Commons in the Age of AI"
 authors: [Shaohui Wang]
 collection: publications
 category: preprints
-working_order: 1
+working_order: 2
 permalink: /publication/governing-the-peer-review-commons
 date: 2026-12-12
 status: 'Under Review'
