@@ -41,7 +41,10 @@
       <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
 
-        {% if post.collection == 'teaching' %}
+        {% if post.collection == 'teaching' and page.entry_cards %}
+          {% if post.type %}<p class="entry__byline">{{ post.type }}</p>{% endif %}
+          {% if post.venue %}<p class="entry__venue">{{ post.venue }}</p>{% endif %}
+        {% elsif post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {% if post.term %}{{ post.term }}{% else %}{{ post.date | date: "%Y" }}{% endif %} </p>
           {% if post.evaluation %}
             <p>Teaching Evaluation: <strong>{{ post.evaluation }}</strong></p>
@@ -93,7 +96,12 @@
     <p class="archive__item-excerpt" itemprop="description"><p>{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<strong><a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></strong></p></p>
     {% endif %}
 
-    {% capture paper_download_attr %}{% if post.paperdownload %} download{% endif %}{% endcapture %}
+    {% if post.collection == 'teaching' and page.entry_cards %}
+      <p class="entry__meta">
+        <span><i class="far fa-calendar" aria-hidden="true"></i> {% if post.term %}{{ post.term }}{% else %}{{ post.date | date: "%Y" }}{% endif %}</span>
+        {% if post.evaluation %}<span><i class="fas fa-clipboard-check" aria-hidden="true"></i> Teaching Evaluation: <strong>{{ post.evaluation }}</strong></span>{% endif %}
+      </p>
+    {% endif %}
     
     {% if post.citation %}
       {% if post.category != 'preprints' %}
@@ -104,10 +112,11 @@
     {% endif %}
 
     {% if post.paperurl or post.slidesurl or post.bibtexurl %}
+      {% capture download_icon %}{% if page.entry_cards %}<i class="fas fa-download" aria-hidden="true"></i> {% endif %}{% endcapture %}
       <p class="archive__item-links">
-        {% if post.paperurl %}<a class="btn btn--primary" href="{{ post.paperurl }}"{{ paper_download_attr }}>{{ post.paper_download_label | default: "Paper Download" }}</a>{% endif %}
-        {% if post.slidesurl %}{% if post.paperurl %} {% endif %}<a class="btn" href="{{ post.slidesurl }}" download>Slides Download</a>{% endif %}
-        {% if post.bibtexurl %}{% if post.paperurl or post.slidesurl %} {% endif %}<a class="btn" href="{{ post.bibtexurl }}" download>BibTeX Download</a>{% endif %}
+        {% if post.paperurl %}<a class="btn btn--primary" href="{{ post.paperurl }}"{% if post.paperdownload %} download{% endif %}>{{ download_icon }}{{ post.paper_download_label | default: "Paper Download" }}</a>{% endif %}
+        {% if post.slidesurl %}<a class="btn" href="{{ post.slidesurl }}" download>{{ download_icon }}Slides Download</a>{% endif %}
+        {% if post.bibtexurl %}<a class="btn" href="{{ post.bibtexurl }}" download>{{ download_icon }}BibTeX Download</a>{% endif %}
       </p>
     {% endif %}
 

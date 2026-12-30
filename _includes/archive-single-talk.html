@@ -27,7 +27,7 @@
     {% endif %}
     <h2 class="archive__item-title" itemprop="headline">
       {% if post.link %}
-        <a href="{{ post.link }}">{{ title }}</a> <a href="{{ base_path }}{{ post.url }}" rel="permalink"><i class="fa fa-link" aria-hidden="true" title="permalink"></i><span class="sr-only">Permalink</span></a>
+        <a href="{{ post.link }}">{{ title | strip }}</a>&nbsp;<a href="{{ base_path }}{{ post.url }}" rel="permalink" title="Talk details"><i class="fa fa-link" aria-hidden="true"></i><span class="sr-only">Permalink</span></a>
       {% else %}
         <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ title }}</a>
       {% endif %}
@@ -35,8 +35,23 @@
     {% if post.read_time %}
       <p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% include read-time.html %}</p>
     {% endif %}
-    {% if post.date %}<p class="page__meta"><i class="fa fa-clock" aria-hidden="true"></i> {% if post.event_dates %}{{ post.event_dates }}{% else %}{{ post.date | date: '%B %d, %Y' }}{% endif %}</p>{% endif %}
-    {% if post.venue %}<p class="archive__item-excerpt" itemprop="description">{{post.type}}, {{ post.venue }},  {{post.location}} {% endif %}
-    {% if post.excerpt %}<p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>{% endif %}
+    {% comment %}Authored talk excerpts are bylines; auto-generated excerpts are summaries.{% endcomment %}
+    {% assign intro = post.excerpt | markdownify | strip %}
+    {% assign author_mark = site.author.name | prepend: '<strong>' | append: '</strong>' %}
+    {% if intro contains author_mark %}
+      <div class="entry__byline">{{ intro }}</div>
+    {% endif %}
+    {% if post.venue %}
+      <p class="entry__venue">{% if post.type %}{{ post.type }}, {% endif %}<strong>{{ post.venue }}</strong></p>
+    {% endif %}
+    {% unless intro == empty or intro contains author_mark %}
+      <div class="entry__summary" itemprop="description">{{ intro }}</div>
+    {% endunless %}
+    {% if post.date or post.location %}
+      <p class="entry__meta">
+        {% if post.date %}<span><i class="far fa-calendar" aria-hidden="true"></i> {% if post.event_dates %}{{ post.event_dates }}{% else %}{{ post.date | date: '%B %d, %Y' }}{% endif %}</span>{% endif %}
+        {% if post.location %}<span><i class="fas fa-location-dot" aria-hidden="true"></i> {{ post.location }}</span>{% endif %}
+      </p>
+    {% endif %}
   </article>
 </div>

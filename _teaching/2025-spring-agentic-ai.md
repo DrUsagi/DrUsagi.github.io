@@ -3,7 +3,7 @@ title: "A Short Lecture about Agentic AI"
 collection: teaching
 type: "Graduate Course Workshop"
 permalink: /teaching/2025-spring-agentic-ai
-venue: "J.Mack Robinson College of Business, Georgia State University"
+venue: "J. Mack Robinson College of Business, Georgia State University"
 date: 2025-01-15
 location: "Atlanta, GA, USA"
 slidesurl: "/files/lecture-about-agentic-ai.pdf"

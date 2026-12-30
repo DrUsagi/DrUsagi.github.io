@@ -119,6 +119,158 @@
 }
 
 
+/* Publications, talks and teaching archives */
+.entry-cards {
+  --entry-border: #cddbe0;
+  --entry-accent: #387f94;
+  --entry-heading: #223b44;
+  --entry-link: #13647c;
+  --entry-secondary: #516770;
+
+  html[data-theme="dark"] & {
+    --entry-border: #788687;
+    --entry-accent: #83cddd;
+    --entry-heading: #fff;
+    --entry-link: #a2e3f4;
+    --entry-secondary: #e0e8e9;
+  }
+
+  > h2 {
+    margin: 1.6em 0 0.6em;
+    font-size: 1.22rem;
+  }
+
+  .archive__item {
+    margin-bottom: 1rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--entry-border);
+    border-inline-start: 3px solid var(--entry-accent);
+    border-radius: 6px;
+    overflow-wrap: anywhere;
+    break-inside: avoid;
+  }
+
+  .archive__item-title {
+    margin: 0 0 0.45em;
+    color: var(--entry-heading);
+    font-size: 1.13rem;
+    line-height: 1.35;
+    text-wrap: pretty;
+
+    a + a {
+      font-size: 0.78em;
+      opacity: 1;
+
+      i { display: inline; }
+    }
+  }
+
+  .wordwrap a,
+  .archive__item-title a,
+  .publication__venue a {
+    color: var(--entry-link);
+    text-underline-offset: 0.18em;
+  }
+
+  .archive__item:hover .archive__item-title,
+  .archive__item-title a {
+    text-decoration: none;
+  }
+
+  .archive__item-title a:hover,
+  .archive__item-title a:focus-visible {
+    text-decoration: underline;
+  }
+
+  .archive__item p {
+    margin: 0;
+    font-size: 0.91rem;
+    line-height: 1.55;
+    text-wrap: pretty;
+  }
+
+  .archive__item {
+    .publication__authors,
+    .entry__byline,
+    .entry__byline p {
+      color: var(--entry-heading);
+      font-size: 0.94rem;
+    }
+
+    .publication__venue,
+    .entry__venue {
+      margin-top: 0.2rem;
+      color: var(--entry-secondary);
+    }
+
+    .publication__detail,
+    .entry__summary,
+    .archive__item-excerpt {
+      margin-top: 0.6rem;
+    }
+
+    .publication__detail + .publication__detail {
+      padding-top: 0.55rem;
+      border-top: 1px solid var(--entry-border);
+      color: var(--entry-secondary);
+    }
+
+    .archive__item-links,
+    .entry__meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem 0.65rem;
+      margin-top: 0.8rem;
+    }
+
+    .entry__meta {
+      column-gap: 1.2rem;
+      color: var(--entry-secondary);
+      font-size: 0.85rem;
+
+      i {
+        margin-inline-end: 0.35em;
+        color: var(--entry-link);
+      }
+    }
+  }
+
+  /* The theme sets both the button border and text color with !important. */
+  .archive__item-links .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    margin: 0;
+    padding: 0.5em 0.82em;
+    border: 1px solid var(--entry-link) !important;
+    border-radius: 4px;
+    background: transparent;
+    color: var(--entry-link) !important;
+    font-size: 0.83rem;
+    line-height: 1.3;
+    text-decoration: none;
+
+    &--primary {
+      color: var(--global-bg-color) !important;
+      background-color: var(--entry-link);
+    }
+
+    &:hover,
+    &:focus-visible {
+      text-decoration: underline;
+      text-underline-offset: 0.18em;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .archive__item { padding: 0.9rem; }
+    .archive__item-title { font-size: 1.1rem; }
+    .archive__item-links .btn { min-height: 40px; }
+    .archive__item .entry__meta { row-gap: 0.25rem; }
+  }
+}
+
 /*
    List view
    ========================================================================== */
