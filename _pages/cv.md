@@ -20,7 +20,7 @@ redirect_from:
 
 Education
 ======
-* **PhD in Computer Information Systems**, J.Mack Robinson College of Business, Georgia State University (Atlanta, USA), September 2024 - Dec 2028 (Expected)
+* **PhD in Business Administration (Information Systems Concentration)**, J. Mack Robinson College of Business, Georgia State University (Atlanta, USA), September 2024 - Dec 2028 (Expected)
 * **MBA (Finance and Digital Innovation Focus)**, University of Hong Kong (Hong Kong SAR), September 2021 - December 2023
 * **Master of Arts in Statistics (Data Science Focus)**, Columbia University (New York City, USA), September 2013 - February 2015
 * **BSc in Statistics**, Sichuan University (Chengdu, China), September 2008 - July 2013
