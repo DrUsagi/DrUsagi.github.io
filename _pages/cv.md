@@ -19,17 +19,13 @@ redirect_from:
 Education
 ======
 * **PhD in Computer Information Systems**, J.Mack Robinson College of Business, Georgia State University (Atlanta, USA), September 2024 - Dec 2028 (Expected)
-* **MBA**, University of Hong Kong (Hong Kong SAR), September 2021 - December 2023
-* **MA in Statistics**, Columbia University (New York City, USA), September 2013 - February 2015
+* **MBA (Finance and Digital Innovation Focus)**, University of Hong Kong (Hong Kong SAR), September 2021 - December 2023
+* **Master of Arts in Statistics (Data Science Focus)**, Columbia University (New York City, USA), September 2013 - February 2015
 * **BSc in Statistics**, Sichuan University (Chengdu, China), September 2008 - July 2013
 
 Research Interests
 ======
-**Track 1 – Human–AI Collaboration:** I study the design and economics of human–AI collaboration, with particular emphasis on delegation, decision fusion, coordination, and complementary intelligence in hybrid human–AI teams.
-
-**Track 2 – AI Strategy and the Economics of Innovation:** I examine how generative AI alters firms' sources of competitive advantage, reorganizes innovation processes, and changes how value is created and captured.
-
-**Methods:** Formal analytical modeling; structural modeling and estimation; computational simulation, including agent-based computational models and LLM-based generative-agent simulations; and design science research.
+{% include research-interests.md %}
 
 Journal Articles
 ======
@@ -39,21 +35,22 @@ Working Papers
 ======
 * **Shaohui Wang** {{ single_author }}. Governing the Peer-Review Commons in the Age of AI.
   * Under Review
-* **Shaohui Wang** {{ single_author }}. The Delegation Efficient Frontier: Evaluating Human-AI Task Allocation. [SSRN 7275801](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7275801). Scheduled for presentation at [WISE 2026](https://wiseconf2026.github.io/).
-* **Shaohui Wang and Siwei Wang**. Dividing Residual Control over AI Learning Assets: Complementary Investment Across Firm Boundaries. [SSRN 7253399](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7253399)
+* **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. The Delegation Efficient Frontier: Evaluating Human-AI Task Allocation. [Earlier version on SSRN (7275801)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7275801).
+  * Presented at [WISE 2026](https://wiseconf2026.github.io/), Lisbon, Portugal
+* **Shaohui Wang and Siwei Wang**. Unbundling Control in AI Sourcing: Contractual Rights and Complementary Investment. [Earlier version on SSRN (7253399)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7253399).
   * Under Review
-* **Shaohui Wang** {{ single_author }}. Who Controls the Model? AI Control Rights and Underinvestment.
   * Presented at AOM Annual Meeting 2026, Philadelphia, USA (TIM Division)
+* **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. Organizing AI Review under Scarce Human Verification.
+  * Presented at the ISS–ISR Workshop 2026
 * **Shaohui Wang** {{ single_author }}. Positive-unlabeled learning without instruments: identified sets for latent-class moments under selected-at-random labeling. [SSRN 6664249](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6664249)
 * **Shaohui Wang, Balasubramaniam Ramesh, Xinyu Fu**. An Accountable Control Layer for Compassionate LLM: A Design Science Approach.
   * Rejected at Information Systems Research, Preparing for Journal Submission
-* **Shaohui Wang** {{ single_author }}. Optimizing Business Forecasting through Human-AI Decision Fusion: A Theoretical Framework and Simulation Study.
-  * Presented at ICIS 2025
 
 Conference Presentations
 ======
-* **Shaohui Wang** {{ single_author }}. The Delegation Efficient Frontier: Evaluating Human-AI Task Allocation. Scheduled for presentation at the [Workshop on Information Systems and Economics (WISE)](https://wiseconf2026.github.io/), December 18, 2026, Lisbon, Portugal.
-* **Shaohui Wang** {{ single_author }}. Who Controls the Model? AI Control Rights and Underinvestment. *Academy of Management Annual Meeting*, 2026, Philadelphia, USA (TIM Division).
+* **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. The Delegation Efficient Frontier: Evaluating Human-AI Task Allocation. Presented at the [Workshop on Information Systems and Economics (WISE)](https://wiseconf2026.github.io/), December 18, 2026, Lisbon, Portugal.
+* **Shaohui Wang, Xinyu Fu, and Balasubramaniam Ramesh**. Organizing AI Review under Scarce Human Verification. Presented at the ISS–ISR Workshop 2026, October 30, San Francisco, CA, USA.
+* **Shaohui Wang and Siwei Wang**. Unbundling Control in AI Sourcing: Contractual Rights and Complementary Investment. Presented at the *Academy of Management Annual Meeting*, 2026, Philadelphia, USA (TIM Division).
 * **Shaohui Wang** {{ single_author }}. Optimizing Business Forecasting through Human-AI Decision Fusion: A Theoretical Framework and Simulation Study. International Conference on Information Systems (ICIS), 2025, Nashville, USA [https://aisel.aisnet.org/icis2025/da_bus/da_bus/3](https://aisel.aisnet.org/icis2025/da_bus/da_bus/3)
 
 Teaching

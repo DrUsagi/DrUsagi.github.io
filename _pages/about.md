@@ -11,11 +11,7 @@ I am a PhD candidate in Computer Information Systems at the [J. Mack Robinson Co
 
 Research Interests
 ======
-**Track 1 – Human–AI Collaboration:** I study the design and economics of human–AI collaboration, with particular emphasis on delegation, decision fusion, coordination, and complementary intelligence in hybrid human–AI teams.
-
-**Track 2 – AI Strategy and the Economics of Innovation:** I examine how generative AI alters firms' sources of competitive advantage, reorganizes innovation processes, and changes how value is created and captured.
-
-**Methods:** Formal analytical modeling; structural modeling and estimation; computational simulation, including agent-based computational models and LLM-based generative-agent simulations; and design science research.
+{% include research-interests.md %}
 
 Background
 ======

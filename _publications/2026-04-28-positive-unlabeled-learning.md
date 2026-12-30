@@ -3,6 +3,7 @@ title: "Positive-unlabeled learning without instruments: identified sets for lat
 authors: [Shaohui Wang]
 collection: publications
 category: preprints
+working_order: 5
 permalink: /publication/2026-04-28-positive-unlabeled-learning
 excerpt: 'This paper establishes sharp identified sets for latent-class moments in selected-at-random positive-unlabeled data without valid instruments.'
 date: 2026-04-28

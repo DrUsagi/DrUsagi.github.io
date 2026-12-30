@@ -14,18 +14,15 @@ author_profile: true
 <!-- New style rendering if publication categories are defined -->
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% assign paper_number = 0 %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% assign paper_number = paper_number | plus: 1 %}
-      {% include archive-single.html paper_number=paper_number %}
+    {% assign papers = site.publications | where: "category", category[0] | reverse %}
+    {% if category[0] == "preprints" %}
+      {% assign papers = papers | sort: "working_order", "last" %}
+    {% endif %}
+    {% if papers.size > 0 %}
+      <h2>{{ category[1].title }}</h2><hr />
+    {% endif %}
+    {% for post in papers %}
+      {% include archive-single.html paper_number=forloop.index %}
     {% endfor %}
   {% endfor %}
 {% else %}
