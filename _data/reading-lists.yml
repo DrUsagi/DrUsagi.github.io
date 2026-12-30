@@ -1952,3 +1952,179 @@ topics:
         venue: "Scientific Reports"
         url: "https://doi.org/10.1038/s41598-025-98385-2"
         notes: "Human-AI collaboration effects on performance and motivation"
+
+  - name: "Game Theory Papers"
+    description: "How bargaining power, private information, and control rights shape deals and decisions, from licensing a technology to delegating a price quote."
+    order: curated
+    items:
+      - title: "The Bargaining Problem"
+        authors: "Nash, J. F., Jr."
+        year: 1950
+        venue: "Econometrica"
+        url: "https://doi.org/10.2307/1907266"
+        notes: "Nash derives a bargaining solution that maximizes the product of each party's gains over walking away."
+
+      - title: "Perfect Equilibrium in a Bargaining Model"
+        authors: "Rubinstein, A."
+        year: 1982
+        venue: "Econometrica"
+        url: "https://doi.org/10.2307/1912531"
+        notes: "When two players take turns making offers, the cost of waiting helps determine how much each can claim."
+
+      - title: "The Costs and Benefits of Ownership: A Theory of Vertical and Lateral Integration"
+        authors: "Grossman, S. J., & Hart, O. D."
+        year: 1986
+        venue: "Journal of Political Economy"
+        url: "https://doi.org/10.1086/261404"
+        notes: "Giving one firm control over decisions a contract leaves open can strengthen its incentive to invest while weakening its partner's."
+
+      - title: "Licensing Contracts: Control Rights, Options, and Timing"
+        authors: "Crama, P., De Reyck, B., & Taneri, N."
+        year: 2017
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.2015.2386"
+        notes: "Why might an inventor earn more by letting a marketing partner decide whether to launch the product?"
+
+      - title: "Strategic Information Transmission"
+        authors: "Crawford, V. P., & Sobel, J."
+        year: 1982
+        venue: "Econometrica"
+        url: "https://doi.org/10.2307/1913390"
+        notes: "An informed adviser can credibly communicate finer distinctions when the adviser's interests are closer to the decision maker's."
+
+      - title: "Bayesian Persuasion"
+        authors: "Kamenica, E., & Gentzkow, M."
+        year: 2011
+        venue: "American Economic Review"
+        url: "https://doi.org/10.1257/aer.101.6.2590"
+        notes: "How should a sender design a signal before seeing the evidence if the receiver knows how the signal works?"
+
+      - title: "Bargaining over Data: When Does Making the Buyer More Informed Help?"
+        authors: "Ray, J., Menon, S., & Mookerjee, V."
+        year: 2020
+        venue: "Information Systems Research"
+        url: "https://doi.org/10.1287/isre.2019.0872"
+        notes: "A data seller can sometimes rescue a negotiation by showing a demo that corrects the buyer's low estimate of the data's value."
+
+      - title: "Formal and Real Authority in Organizations"
+        authors: "Aghion, P., & Tirole, J."
+        year: 1997
+        venue: "Journal of Political Economy"
+        url: "https://doi.org/10.1086/262063"
+        notes: "A manager may hold the formal right to decide while the employee who gathers the information has effective control."
+
+      - title: "Authority and Communication in Organizations"
+        authors: "Dessein, W."
+        year: 2002
+        venue: "The Review of Economic Studies"
+        url: "https://doi.org/10.1111/1467-937X.00227"
+        notes: "When interests are close enough, a manager can do better by handing the decision to an informed employee than by asking for advice."
+
+      - title: "Optimal Delegation"
+        authors: "Alonso, R., & Matouschek, N."
+        year: 2008
+        venue: "The Review of Economic Studies"
+        url: "https://doi.org/10.1111/j.1467-937X.2007.00471.x"
+        notes: "Which choices should a principal leave open to an agent who knows more but wants a different outcome?"
+
+      - title: "Price Delegation with Learning Agents"
+        authors: "Atasu, A., Ciocan, D. F., & Désir, A."
+        year: 2024
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.2023.4939"
+        notes: "How should a firm pay a salesperson who both learns what a customer will pay and decides what price to quote?"
+
+      - title: "Persuasion Meets Delegation"
+        authors: "Kolotilin, A., & Zapechelnyuk, A."
+        year: 2025
+        venue: "Econometrica"
+        url: "https://doi.org/10.3982/ECTA17051"
+        notes: "The authors identify conditions under which restricting what an agent knows is equivalent to restricting what the agent can do."
+
+  - name: "Simulation"
+    description: "Building and testing simulation models, with applications to organizational learning, digital markets, and peer review."
+    order: curated
+    items:
+      - title: "Developing Theory Through Simulation Methods"
+        authors: "Davis, J. P., Eisenhardt, K. M., & Bingham, C. B."
+        year: 2007
+        venue: "Academy of Management Review"
+        url: "https://doi.org/10.5465/amr.2007.24351453"
+        notes: "A guide to turning a few theoretical assumptions into a simulation and using unexpected results to refine the theory."
+
+      - title: "Active Nonlinear Tests (ANTs) of Complex Simulation Models"
+        authors: "Miller, J. H."
+        year: 1998
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.44.6.820"
+        notes: "An automated search looks for combinations of parameters that overturn a simulation's conclusions."
+
+      - title: "Heterogeneity and Network Structure in the Dynamics of Diffusion: Comparing Agent-Based and Differential Equation Models"
+        authors: "Rahmandad, H., & Sterman, J."
+        year: 2008
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.1070.0787"
+        notes: "When do individual differences and network ties change diffusion enough to justify an agent-based model over aggregate equations?"
+
+      - title: "Simulating Macro-Level Effects from Micro-Level Observations"
+        authors: "Smith, E. B., & Rand, W."
+        year: 2018
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.2017.2877"
+        notes: "A job search example shows how to turn behavior observed in the lab into rules for agents and trace the long-run consequences."
+
+      - title: "Exploration and Exploitation in Organizational Learning"
+        authors: "March, J. G."
+        year: 1991
+        venue: "Organization Science"
+        url: "https://doi.org/10.1287/orsc.2.1.71"
+        notes: "When people learn the organization's beliefs too quickly, the organization can lose the diversity of ideas it needs to improve."
+
+      - title: "Adaptation on Rugged Landscapes"
+        authors: "Levinthal, D. A."
+        year: 1997
+        venue: "Management Science"
+        url: "https://doi.org/10.1287/mnsc.43.7.934"
+        notes: "When organizational choices interact, firms that make small improvements from different starting points can end up on different local peaks."
+
+      - title: "The Network Structure of Exploration and Exploitation"
+        authors: "Lazer, D., & Friedman, A."
+        year: 2007
+        venue: "Administrative Science Quarterly"
+        url: "https://doi.org/10.2189/asqu.52.4.667"
+        notes: "In simulated networks, sharing good solutions quickly helps groups at first but can crowd out the search for better alternatives."
+
+      - title: "Consumption and Performance: Understanding Longitudinal Dynamics of Recommender Systems via an Agent-Based Simulation Framework"
+        authors: "Zhang, J., Adomavicius, G., Gupta, A., & Ketter, W."
+        year: 2020
+        venue: "Information Systems Research"
+        url: "https://doi.org/10.1287/isre.2019.0876"
+        notes: "What happens to a recommender system over time when users keep choosing the products it suggests?"
+
+      - title: "Artificial Intelligence, Algorithmic Pricing, and Collusion"
+        authors: "Calvano, E., Calzolari, G., Denicolò, V., & Pastorello, S."
+        year: 2020
+        venue: "American Economic Review"
+        url: "https://doi.org/10.1257/aer.20190623"
+        notes: "In repeated pricing simulations, algorithms learn to sustain prices above competitive levels without communicating."
+
+      - title: "Generativity and Profitability on B2B Innovation Platforms: A Simulation-Based Theory Development"
+        authors: "Haki, K., Tanriverdi, H., Safaei, D., Schmid, M., Aier, S., & Winter, R."
+        year: 2024
+        venue: "MIS Quarterly"
+        url: "https://doi.org/10.25300/MISQ/2023/17710"
+        notes: "How does the complexity of a market opportunity affect whether partners use an innovation platform and who profits from it?"
+
+      - title: "The Big Consequences of Small Biases: A Simulation of Peer Review"
+        authors: "Day, T. E."
+        year: 2015
+        venue: "Research Policy"
+        url: "https://doi.org/10.1016/j.respol.2015.01.006"
+        notes: "A simulation of grant review shows how small biases in scores can produce large differences in funding rates."
+
+      - title: "Designing Grant-Review Panels for Better Funding Decisions: Lessons from an Empirically Calibrated Simulation Model"
+        authors: "Feliciani, T., Morreau, M., Luo, J., Lucas, P., & Shankar, K."
+        year: 2022
+        venue: "Research Policy"
+        url: "https://doi.org/10.1016/j.respol.2021.104467"
+        notes: "The authors vary grading scales and voting rules to see how often simulated panels fund the same proposals as an expert panel."

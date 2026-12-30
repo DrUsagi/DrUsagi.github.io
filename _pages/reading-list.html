@@ -8,11 +8,33 @@ author_profile: true
 {% include base_path %}
 
 <style>
+  .reading-list-topics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em 1.25em;
+    margin: 1em 0 1.5em;
+    font-size: 0.9em;
+    font-weight: 600;
+  }
+
+  .reading-list-topics a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--global-link-color);
+    text-underline-offset: 0.25em;
+  }
+
+  .reading-list-topics a:hover,
+  .reading-list-topics a:focus-visible {
+    text-decoration-color: currentColor;
+  }
+
   .reading-list-container {
     margin-bottom: 2em;
   }
   
   .reading-list-header {
+    scroll-margin-top: 80px;
     cursor: pointer;
     user-select: none;
     padding: 1em;
@@ -87,10 +109,16 @@ author_profile: true
 
 This page contains curated reading lists organized by topic. These are papers, books, and articles that I find particularly valuable for my research and interests.
 
+<nav class="reading-list-topics" aria-label="Reading list topics">
+  {% for topic in site.data.reading-lists.topics %}
+    <a href="#{{ topic.name | slugify }}">{{ topic.name }}</a>
+  {% endfor %}
+</nav>
+
 {% for topic in site.data.reading-lists.topics %}
   <div class="reading-list-container">
-    <div class="reading-list-header" onclick="toggleReadingList('{{ topic.name | slugify }}')">
-      <h2 id="{{ topic.name | slugify }}">{{ topic.name }}</h2>
+    <div class="reading-list-header" id="{{ topic.name | slugify }}" onclick="toggleReadingList('{{ topic.name | slugify }}')">
+      <h2>{{ topic.name }}</h2>
       <span class="reading-list-toggle" id="toggle-{{ topic.name | slugify }}">▼</span>
     </div>
     
@@ -98,7 +126,10 @@ This page contains curated reading lists organized by topic. These are papers, b
       <p class="reading-list-description"><em>{{ topic.description }}</em></p>
       
       <ul class="reading-list-items">
-        {% assign sorted_items = topic.items | sort: 'title' %}
+        {% assign sorted_items = topic.items %}
+        {% unless topic.order == 'curated' %}
+          {% assign sorted_items = topic.items | sort: 'title' %}
+        {% endunless %}
         {% for item in sorted_items %}
           <li class="reading-list-item">
             <strong><span class="reading-list-number">[{{ forloop.index }}]</span>{{ item.title }}</strong>
@@ -142,9 +173,13 @@ This page contains curated reading lists organized by topic. These are papers, b
     }
   }
   
-  // 页面加载时，所有分类默认展开
-  document.addEventListener('DOMContentLoaded', function() {
-    // 所有分类默认展开，无需额外操作
+  document.querySelectorAll('.reading-list-topics a').forEach(function(link) {
+    link.addEventListener('click', function() {
+      const topicId = link.hash.slice(1);
+      if (document.getElementById('content-' + topicId).classList.contains('collapsed')) {
+        toggleReadingList(topicId);
+      }
+    });
   });
 </script>
 
