@@ -43,6 +43,9 @@
 
         {% if post.collection == 'teaching' %}
           <p> {{ post.type }}, <i>{{ post.venue }}</i>, {% if post.term %}{{ post.term }}{% else %}{{ post.date | date: "%Y" }}{% endif %} </p>
+          {% if post.evaluation %}
+            <p>Teaching Evaluation: <strong>{{ post.evaluation }}</strong></p>
+          {% endif %}
         {% elsif post.collection == 'publications' %}
           {% if post.authors.size > 0 %}
             <p class="publication__authors">

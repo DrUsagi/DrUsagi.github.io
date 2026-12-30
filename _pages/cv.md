@@ -8,6 +8,7 @@ redirect_from:
 ---
 
 {% include base_path %}
+{% assign cis_8694 = site.teaching | where: 'url', '/teaching/cis-8694-fall-2026/' | first %}
 {% capture single_author %}<span class="publication__badge"><i class="fas fa-user" aria-hidden="true"></i> Single Author</span>{% endcapture %}
 
 <div style="text-align: center; margin-bottom: 2em;">
@@ -55,7 +56,8 @@ Conference Presentations
 
 Teaching
 ======
-* **[CIS 8694: AI for Decision Making]({{ '/teaching/cis-8694-fall-2026/' | relative_url }})**, Fall 2026. Independent Instructor, master's course, Georgia State University. [Download lecture slides]({{ '/teaching/cis-8694-fall-2026/#lecture-slides' | relative_url }}).
+* **[{{ cis_8694.title }}]({{ cis_8694.url | relative_url }})**, {{ cis_8694.term }}. Independent Instructor, master's course, Georgia State University.<br>
+  Teaching Evaluation: **{{ cis_8694.evaluation }}** · [Download lecture slides]({{ cis_8694.url | relative_url }}#lecture-slides)
 
 Services
 ======
